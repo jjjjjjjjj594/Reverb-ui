@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reverb — Music Streaming UI Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <div class="logo"><span class="logo-dot"></span>reverb</div>
+    <div class="search-box">
+      <span class="search-icon">&#9906;</span>
+      <input type="text" id="searchInput" placeholder="Songs, artists, playlists khojo...">
+    </div>
+    <div class="avatar">R</div>
+  </header>
+
+  <div class="body-row">
+    <aside class="sidebar" id="sidebar">
+      <nav class="side-nav">
+        <button class="side-link active" data-view="home"><span class="side-icon">&#8962;</span>Home</button>
+        <button class="side-link" data-view="search"><span class="side-icon">&#9906;</span>Search</button>
+        <button class="side-link" data-view="library"><span class="side-icon">&#9776;</span>Your Library</button>
+      </nav>
+      <div class="side-divider"></div>
+      <div class="side-playlists" id="sidePlaylists"></div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+      <!-- rendered by script.js -->
+    </main>
+  </div>
+
+  <footer class="now-playing-bar" id="nowPlayingBar">
+    <div class="np-track">
+      <div class="np-art" id="npArt"></div>
+      <div class="np-meta">
+        <div class="np-title" id="npTitle">Kuch bhi play nahi ho raha</div>
+        <div class="np-artist" id="npArtist">Ek gaana chuno shuru karne ke liye</div>
+      </div>
+      <button class="like-btn" id="npLikeBtn" aria-label="Like">&#9825;</button>
+    </div>
+
+    <div class="np-center">
+      <div class="np-controls">
+        <button class="np-icon-btn" id="shuffleBtn" aria-label="Shuffle">&#8646;</button>
+        <button class="np-icon-btn" id="prevBtn" aria-label="Previous">&#9198;</button>
+        <button class="np-play-btn" id="playBtn" aria-label="Play">&#9654;</button>
+        <button class="np-icon-btn" id="nextBtn" aria-label="Next">&#9197;</button>
+        <button class="np-icon-btn" id="repeatBtn" aria-label="Repeat">&#8635;</button>
+      </div>
+      <div class="np-progress-row">
+        <span class="np-time" id="npCurrentTime">0:00</span>
+        <input type="range" id="npSeek" class="np-seek" min="0" max="100" value="0">
+        <span class="np-time" id="npDuration">0:00</span>
+      </div>
+    </div>
+
+    <div class="np-volume">
+      <span class="np-icon-static">&#128266;</span>
+      <input type="range" id="npVolume" class="np-vol-slider" min="0" max="100" value="70">
+    </div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
